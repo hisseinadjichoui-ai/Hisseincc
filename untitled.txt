@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>À propos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>À propos de moi</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Biographie</h2>
+    <p>Je suis Hissein Adji Choui, étudiant en Licence 1 Informatique.</p>
+
+    <h2>Parcours</h2>
+    <ul>
+        <li>Formation en art oratoire</li>
+        <li>Formation en langue anglaise</li>
+        <li>Attestation en journalisme</li>
+    </ul>
+
+    <h2>Compétences</h2>
+    <ul>
+        <li>HTML / CSS</li>
+        <li>Communication</li>
+        <li>Travail en équipe</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2026 Hissein Adji Choui</p>
+</footer>
+
+</body>
+</html>
